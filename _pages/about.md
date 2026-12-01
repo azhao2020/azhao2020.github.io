@@ -7,15 +7,19 @@ redirect_from:
   - /about.html
 ---
 
-I’m an assistant professor of Electrical, Biomedical, and Mechatronics Engineering at Fairfield University. I develop data-driven methods to model, monitor, and control dynamic systems, from robotic mechanisms to physiological systems.
+I’m an assistant professor of Electrical, Biomedical, and Mechatronics Engineering at Fairfield University. My research focuses on dynamics and control, data-driven modeling, and AI in healthcare. I develop learning-based models and control methods for mechanical and robotic systems and use machine learning to interpret physiological signals for health monitoring.
 
 [Google Scholar]({{ site.author.googlescholar }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/) · [Email](mailto:{{ site.author.email }})
 
 ## Research
 
-**Physiological signal modeling.** I use system identification and machine learning to study cerebral blood flow and investigate what noninvasive signals can reveal about intracranial pressure and vascular aging.
+### Learning-Based Control and Robotics
 
-**Learning-based control and robotics.** I study how neural networks can approximate system dynamics and support optimal control, including inverse kinematics for parallel robots and transfer learning for reduced-order models.
+I study how neural networks can approximate system dynamics and support optimal control. My work includes inverse kinematics for parallel robots and transfer learning for reduced-order models.
+
+### AI in the Healthcare
+
+I use system identification and machine learning to analyze physiological signals. My work includes using noninvasive measurements to estimate intracranial pressure and assess vascular aging.
 
 ## Background
 
