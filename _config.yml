@@ -22,7 +22,7 @@ repository               : "azhao2020/azhao2020.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "anni-zhao-headshot.jpg"
+  avatar           : "anni-zhao-headshot.jpg?v=1f24892"
   name             : "Anni Zhao"
   pronouns         : # example: "she/her"  
   bio              : "Dynamics and control, Data-driven modeling, and Robotics"
