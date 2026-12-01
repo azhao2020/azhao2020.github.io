@@ -1,36 +1,21 @@
 ---
 layout: archive
-title: "Publications"
+title: "Selected Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>See <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> for my publication list and citation information.</p>
 
-{% include base_path %}
+<h2>Physiological signals and healthcare</h2>
+<ul>
+  <li><a href="https://arxiv.org/abs/2605.16969">Brain Vascular Age Prediction Using Cerebral Blood Flow Velocity and Machine Learning Algorithms</a><br>Anni Zhao, Alex Bateh, Tyler Baldridge, Sandra Billinger, and Xiao Hu. <em>arXiv preprint</em>, 2026.</li>
+  <li><a href="https://arxiv.org/abs/2601.20916">Noninvasive Intracranial Pressure Estimation Using Subspace System Identification and Bespoke Machine Learning Algorithms: A Learning-to-Rank Approach</a><br>Anni Zhao et al. <em>arXiv preprint</em>, 2026.</li>
+  <li><a href="https://doi.org/10.1088/1361-6579/adf1d3">Physics-informed neural networks for physiological signal processing and modeling: a narrative review</a><br>Anni Zhao, Davood Fattahi, and Xiao Hu. <em>Physiological Measurement</em>, 2025.</li>
+</ul>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2>Control and robotics</h2>
+<ul>
+  <li><a href="https://doi.org/10.1016/j.engappai.2024.108899">Radial basis function neural networks for optimal control with model reduction and transfer learning</a><br>Anni Zhao, Siyuan Xing, Xi Wang, and Jian-Qiao Sun. <em>Engineering Applications of Artificial Intelligence</em>, 2024.</li>
+  <li><a href="https://www.mdpi.com/2218-6581/12/5/135">Data-Driven Inverse Kinematics Approximation of a Delta Robot with Stepper Motors</a><br>Anni Zhao, Arash Toudeshki, Reza Ehsani, and Jian-Qiao Sun. <em>Robotics</em>, 2023.</li>
+</ul>
