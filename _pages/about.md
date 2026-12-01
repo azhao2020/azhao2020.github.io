@@ -21,6 +21,10 @@ I study how neural networks can approximate system dynamics and support optimal 
 
 I use system identification and machine learning to analyze physiological signals. My work includes using noninvasive measurements to estimate intracranial pressure and assess vascular aging.
 
+## Work with Me
+
+I’m actively recruiting undergraduate and graduate students to work with me on learning-based control, robotics, and AI in healthcare. If you’re interested, [email me](mailto:{{ site.author.email }}) with a brief note about your background and research interests.
+
 ## Background
 
 Before joining Fairfield University, I was a postdoctoral fellow at the Center for Data Science in Emory University’s Nell Hodgson Woodruff School of Nursing. There, I applied machine learning and system identification to physiological signals, including cerebral blood flow and other measurements used in neurological monitoring.
