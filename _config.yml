@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Anni Zhao, PhD"
 title_separator          : "-"
 name                     : &name "Anni Zhao"
-description              : &description "Research in data-driven control, robotics, and machine learning for physiological signals."
+description              : &description "Research in dynamics and control, data-driven modeling, and machine learning algorithms for healthcare problems."
 url                      : "https://azhao2020.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "azhao2020/azhao2020.github.io"
@@ -25,11 +25,11 @@ author:
   avatar           :
   name             : "Anni Zhao"
   pronouns         : # example: "she/her"  
-  bio              : "Data-driven control, robotics, and physiological signal modeling"
+  bio              : "Dynamics and control, Data-driven modeling, and Robotics"
   location         : "Fairfield, Connecticut"
   employer         : "Fairfield University"
   uri              : # URL
-  email            : "azhao@fairfield.edu"
+  email            : "azhao2019@outlook.com"
 
   # Academic websites
   academia         : # URL
