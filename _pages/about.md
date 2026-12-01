@@ -19,6 +19,8 @@ I’m an assistant professor of Electrical, Biomedical, and Mechatronics Enginee
 
 ## Background
 
-I earned my PhD in mechanical engineering at the University of California, Merced. Before joining Fairfield, I worked on machine learning for physiological signals at Emory University’s Center for Data Science.
+Before joining Fairfield University, I was a postdoctoral fellow at the Center for Data Science in Emory University’s Nell Hodgson Woodruff School of Nursing. There, I applied machine learning and system identification to physiological signals, including cerebral blood flow and other measurements used in neurological monitoring.
+
+I earned my PhD in mechanical engineering from the University of California, Merced in 2023. My doctoral research combined model reduction and machine learning for optimal control, with applications to robotics and rail vehicle dynamics. I hold master’s degrees in mechanical engineering from Florida Institute of Technology and in mechatronics engineering from Shijiazhuang Tiedao University, and a bachelor’s degree in mechatronics engineering from Jimei University.
 
 [Browse selected publications]({{ '/publications/' | relative_url }})
