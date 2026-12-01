@@ -9,7 +9,7 @@ redirect_from:
 
 I’m an assistant professor of Electrical, Biomedical, and Mechatronics Engineering at Fairfield University. I develop data-driven methods to model, monitor, and control dynamic systems, from robotic mechanisms to physiological systems.
 
-[Google Scholar]({{ site.author.googlescholar }}) · [Email](mailto:{{ site.author.email }})
+[Google Scholar]({{ site.author.googlescholar }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/) · [Email](mailto:{{ site.author.email }})
 
 ## Research
 
