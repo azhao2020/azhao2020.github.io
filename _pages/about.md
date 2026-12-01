@@ -9,7 +9,7 @@ redirect_from:
 
 I’m an assistant professor of Electrical, Biomedical, and Mechatronics Engineering at Fairfield University. I develop data-driven methods to model, monitor, and control dynamic systems, from robotic mechanisms to physiological systems.
 
-[Fairfield faculty profile](https://www.fairfield.edu/faculty-and-staff/profile/?username=azhao) · [Google Scholar]({{ site.author.googlescholar }}) · [Email](mailto:{{ site.author.email }})
+[Google Scholar]({{ site.author.googlescholar }}) · [Email](mailto:{{ site.author.email }})
 
 ## Research
 
