@@ -11,17 +11,6 @@ I’m an assistant professor of Electrical, Biomedical, and Mechatronics Enginee
 
 [Google Scholar]({{ site.author.googlescholar }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/) · [Email](mailto:{{ site.author.email }})
 
-## Research
-
-### Learning-Based Control and Robotics
-
-I study how neural networks can approximate system dynamics and support optimal control. My work includes inverse kinematics for parallel robots and transfer learning for reduced-order models.
-
-### AI in the Healthcare
-
-I use system identification and machine learning to analyze physiological signals. My work includes using noninvasive measurements to estimate intracranial pressure and assess vascular aging.
-
-
 ## Work with Me
 
 I’m actively recruiting undergraduate and graduate students and seeking collaborators from industry and other universities. To work together on learning-based control, robotics, or AI in healthcare, please [email me](mailto:{{ site.author.email }}) with a brief note about your interests or project idea.
@@ -32,4 +21,4 @@ Before joining Fairfield University, I was a postdoctoral fellow at the Center f
 
 I earned my PhD in mechanical engineering from the University of California, Merced in 2023. My doctoral research combined model reduction and machine learning for optimal control, with applications to robotics and rail vehicle dynamics. I hold master’s degrees in mechanical engineering from Florida Institute of Technology and in mechatronics engineering from Shijiazhuang Tiedao University, and a bachelor’s degree in mechatronics engineering from Jimei University.
 
-[Browse selected publications]({{ '/publications/' | relative_url }})
+[Explore my research and publications]({{ '/research/' | relative_url }})
