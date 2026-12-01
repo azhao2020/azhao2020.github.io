@@ -13,7 +13,7 @@ I’m an assistant professor of Electrical, Biomedical, and Mechatronics Enginee
 
 ## Work with Me
 
-I’m actively recruiting undergraduate and graduate students and seeking collaborators from industry and other universities. To work together on learning-based control, robotics, or AI in healthcare, please [email me](mailto:{{ site.author.email }}) with a brief note about your interests or project idea.
+I’m actively recruiting undergraduate and graduate students and seeking collaborators from industry and other universities. If you’d like to work together on learning-based control, robotics, or AI in healthcare, please feel free to [reach out by email](mailto:{{ site.author.email }}).
 
 ## Background
 
