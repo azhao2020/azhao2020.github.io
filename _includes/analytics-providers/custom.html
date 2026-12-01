@@ -1,3 +1,5 @@
-<!-- start custom analytics snippet -->
-
-<!-- end custom analytics snippet -->
+{% assign goatcounter_code = site.analytics.goatcounter_code | default: "" | strip %}
+{% if goatcounter_code != "" %}
+<script async src="https://gc.zgo.at/count.js"
+        data-goatcounter="https://{{ goatcounter_code | escape }}.goatcounter.com/count"></script>
+{% endif %}
