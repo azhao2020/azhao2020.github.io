@@ -23,7 +23,7 @@ repository               : "azhao2020/azhao2020.github.io"
 author:
   # Biographic information
   avatar           :
-  name             : &name "Anni Zhao"
+  name             : "Anni Zhao"
   pronouns         : # example: "she/her"  
   bio              : "Data-driven control, robotics, and physiological signal modeling"
   location         : "Fairfield, Connecticut"
