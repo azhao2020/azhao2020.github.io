@@ -23,9 +23,7 @@ I use system identification and machine learning to analyze physiological signal
 
 ## Work with Me
 
-I’m actively recruiting undergraduate and graduate students to work with me on learning-based control, robotics, and AI in healthcare. If you’re interested, [email me](mailto:{{ site.author.email }}) with a brief note about your background and research interests.
-
-I’m also actively seeking research collaborators from industry and other universities. If you’re interested in working together on learning-based control, robotics, or AI in healthcare, [email me](mailto:{{ site.author.email }}) with a brief description of the problem or project you’d like to explore.
+I’m actively recruiting undergraduate and graduate students and seeking collaborators from industry and other universities. To work together on learning-based control, robotics, or AI in healthcare, [email me](mailto:{{ site.author.email }}) with a brief note about your interests or project idea.
 
 ## Background
 
